@@ -1,0 +1,166 @@
+.invoice_main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: auto;
+
+  .invoice_wrap {
+    width: 210mm;
+    height: 297mm;
+    background: rgba(245, 245, 245, 0.459);
+    padding: 20px;
+
+    h4 {
+      color: rgba(0, 0, 0, 0.849);
+    }
+
+    .logo_section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      img {
+        width: 20%;
+      }
+      p {
+        font-size: 12px;
+        font-weight: 500;
+      }
+    }
+
+    .invoice {
+      text-align: center;
+    }
+
+    .invoice_no_parent {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #ddddddde;
+      padding: 5px 10px;
+      height: 25px;
+
+      .invoice_no,
+      .invoice_date,
+      .due_date {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+
+        h3 {
+          font-size: 18px;
+          font-weight: 600;
+        }
+        span {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+    }
+
+    .company_bill_main {
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      width: 100%;
+      gap: 50px;
+
+      .company_name,
+      .company_address {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        line-height: 0px;
+      }
+
+      .company_wrap {
+        display: flex;
+        flex-direction: column;
+        line-height: 10px;
+        padding-top: 20px;
+        width: 50%;
+      }
+
+      .bill_name {
+        display: flex;
+        flex-direction: column;
+        line-height: 10px;
+        padding-top: 20px;
+        width: 50%;
+      }
+    }
+
+    .invoice-container {
+      width: 100%;
+      max-width: 800px;
+      margin: 20px auto;
+      padding-bottom: 30px;
+    }
+
+    .invoice-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: "Arial", sans-serif;
+      font-size: 15px;
+
+      thead {
+        background: #f7faf7;
+        border-bottom: 2px solid #b14b34;
+
+        th {
+          text-align: left;
+          padding: 10px 12px;
+          color: #444;
+          font-weight: 600;
+          letter-spacing: 0.4px;
+        }
+      }
+
+      tbody {
+        tr {
+          border-bottom: 1px solid #e2e8e2;
+        }
+
+        td {
+          padding: 10px 12px;
+          color: #333;
+        }
+      }
+    }
+
+    .wrapper {
+      display: flex;
+      width: 85%;
+
+      .pay_main {
+        display: flex;
+        flex-direction: column;
+        line-height: 0px;
+        width: 50%;
+
+        .bank_name_wrap {
+          display: flex;
+          gap: 20px;
+          align-items: center;
+        }
+      }
+
+      .sub_total_main {
+        display: flex;
+        flex-direction: column;
+        line-height: 0px;
+        width: 50%;
+
+        .sub_total {
+          display: flex;
+          gap: 20px;
+          justify-content: center;
+          align-items: center;
+        }
+      }
+    }
+  }
+}
